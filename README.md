@@ -28,6 +28,6 @@
 
 <div align="center">
   <a href="mailto:tekoninverso@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tekoninverso@gmail.com-0b1120?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-parthbiswas9266@gmail.com-0b1120?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
   </a>
 </div>
