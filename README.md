@@ -1,34 +1,33 @@
-# Parth Biswas
+<div align="center">
+  <img src="./header.svg" alt="Parth Biswas - Full-Stack AI-First Developer" width="100%" />
+</div>
 
-Welcome to my GitHub profile! I build software projects and practical hardware/software integrations.
+<br/>
 
-## GitHub traffic dashboard
+<div align="center">
 
-> Automatically refreshed by GitHub Actions. Traffic figures cover GitHub's rolling 14-day window.
-> Unique counts are summed across repositories and are **not** unique people across the whole profile.
+**Building fast web apps, intelligent workflows, and clean API integrations.**
 
-<!-- TRAFFIC-DASHBOARD:START -->
-**Last updated:** 2026-11-26 UTC  
-**Window:** rolling 14 days  
+[![MongoDB](https://img.shields.io/badge/MongoDB-0b1120?style=for-the-badge&logo=mongodb&logoColor=47A248)](https://github.com/Parthbiswas9266)
+[![Express](https://img.shields.io/badge/Express-0b1120?style=for-the-badge&logo=express&logoColor=ffffff)](https://github.com/Parthbiswas9266)
+[![React](https://img.shields.io/badge/React-0b1120?style=for-the-badge&logo=react&logoColor=61DAFB)](https://github.com/Parthbiswas9266)
+[![Node.js](https://img.shields.io/badge/Node.js-0b1120?style=for-the-badge&logo=node.js&logoColor=5FA04E)](https://github.com/Parthbiswas9266)
+[![AI & APIs](https://img.shields.io/badge/AI%20Tools%20%26%20APIs-0b1120?style=for-the-badge&logo=openai&logoColor=00f0ff)](https://github.com/Parthbiswas9266)
 
-| Public repository | Clone events | Unique cloners |
-|---|---:|---:|
-| [circuithub-html](https://github.com/Parthbiswas9266/circuithub-html) | 33 | 22 |
-| [cpp-practice](https://github.com/Parthbiswas9266/cpp-practice) | 5 | 5 |
-| [embedded-firmware-practice](https://github.com/Parthbiswas9266/embedded-firmware-practice) | 6 | 6 |
-| [Momentary-Pulse-Relay-Controller](https://github.com/Parthbiswas9266/Momentary-Pulse-Relay-Controller) | 16 | 15 |
-| [NetCore-RP2040](https://github.com/Parthbiswas9266/NetCore-RP2040) | 30 | 23 |
-| [Parthbiswas9266](https://github.com/Parthbiswas9266/Parthbiswas9266) | 202 | 76 |
-| [pocket-tasks](https://github.com/Parthbiswas9266/pocket-tasks) | 6 | 5 |
-| [rock-paper-scissors-game](https://github.com/Parthbiswas9266/rock-paper-scissors-game) | 2 | 2 |
-| [tekon-inverso-website](https://github.com/Parthbiswas9266/tekon-inverso-website) | 65 | 36 |
+</div>
 
-**Totals:** 365 clone events · 190 summed unique cloners.
+<br/>
 
-_Unique-cloner counts are summed across repositories. The same person may appear in multiple repositories' counts._
-<!-- TRAFFIC-DASHBOARD:END -->
+<div align="center">
 
-## Featured projects
+`REST APIs` · `LLM Integration` · `Tailwind CSS` · `Vite` · `GitHub Actions` · `Vercel`
 
-- [Momentary Pulse Relay Controller](https://github.com/Parthbiswas9266/Momentary-Pulse-Relay-Controller)
-- [Rock Paper Scissors Game](https://github.com/Parthbiswas9266/rock-paper-scissors-game)
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="mailto:tekoninverso@gmail.com">
+    <img src="https://img.shields.io/badge/Email-tekoninverso@gmail.com-0b1120?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
+  </a>
+</div>
