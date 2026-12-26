@@ -18,7 +18,7 @@
 
 <div align="center">
 
-#### **⚡ Full-Stack & Cloud**
+#### `FULL-STACK & CLOUD`
 ![React](https://img.shields.io/badge/React-0b1120?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-0b1120?style=for-the-badge&logo=vite&logoColor=646CFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1120?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
@@ -30,14 +30,14 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b1120?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 ![Vercel](https://img.shields.io/badge/Vercel-0b1120?style=for-the-badge&logo=vercel&logoColor=ffffff)
 
-#### **🤖 AI-First & Automation**
+#### `AI-FIRST & AUTOMATION`
 ![n8n](https://img.shields.io/badge/n8n-0b1120?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Codex](https://img.shields.io/badge/Codex-0b1120?style=for-the-badge&logo=openai&logoColor=00f0ff)
 ![Antigravity](https://img.shields.io/badge/Antigravity-0b1120?style=for-the-badge&logo=sparkles&logoColor=c084fc)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-0b1120?style=for-the-badge&logo=anthropic&logoColor=38bdf8)
 ![AI Workflows](https://img.shields.io/badge/AI_Workflows-0b1120?style=for-the-badge&logo=probot&logoColor=22c55e)
 
-#### **🛠️ Electronics & Professional PCB Design**
+#### `ELECTRONICS & PCB DESIGN`
 ![KiCad](https://img.shields.io/badge/KiCad-0b1120?style=for-the-badge&logo=kicad&logoColor=314CB0)
 ![EasyEDA](https://img.shields.io/badge/EasyEDA-0b1120?style=for-the-badge&logo=circuitverse&logoColor=38bdf8)
 ![ESP32](https://img.shields.io/badge/ESP32-0b1120?style=for-the-badge&logo=espressif&logoColor=E7352C)
