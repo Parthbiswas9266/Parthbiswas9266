@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" alt="Parth Biswas - Full-Stack AI-First Developer" width="100%" />
+  <img src="header.svg" alt="Parth Biswas - Full-Stack AI-First Developer" width="100%" />
 </div>
 
 <br/>
